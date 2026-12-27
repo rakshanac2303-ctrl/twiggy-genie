@@ -1,0 +1,21 @@
+# Environment
+.env
+*.local
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Node / React
+node_modules/
+frontend/dist/
+
+# Eval artifacts
+eval/last_report.json
+eval/last_report.md
